@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090d" />
+  <meta name="description" content="Flirt AI — o'zingga mos AI personaj bilan suhbatlash." />
+  <title>Flirt AI — Discover</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Flirt AI bosh sahifa"><span class="brand-mark">F</span><span>flirt<span class="brand-light">.ai</span></span></a>
+      <div class="side-label">MENU</div>
+      <nav class="nav-list" aria-label="Asosiy menyu">
+        <a class="nav-item active" href="#home"><span class="nav-icon">⌂</span> Discover</a>
+        <a class="nav-item" href="#favorites" data-local-nav="favorites"><span class="nav-icon">♡</span> Favorites</a>
+        <a class="nav-item" href="#chats" data-local-nav="chats"><span class="nav-icon">▤</span> My chats</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span class="note-dot"></span><div><strong>Your space</strong><small>Find your next conversation.</small></div></div>
+        <div class="profile-mini"><div class="avatar-small">G</div><div class="profile-copy"><strong>Guest user</strong><small>Free account</small></div><span class="more">···</span></div>
+      </div>
+    </aside>
+    <main class="main-content" id="home">
+      <header class="topbar"><button class="mobile-menu" id="menuButton" aria-label="Menyuni ochish">☰</button><div class="breadcrumb">Explore <span>/</span> <strong>Discover</strong></div><div class="top-actions"><span class="free-pill"><i></i> Free experience</span><button class="top-avatar" aria-label="Profil">G</button></div></header>
+      <section class="hero">
+        <div class="hero-copy"><div class="eyebrow"><span class="spark">✦</span> YOUR AI COMPANION SPACE</div><h1>Every connection<br>starts with <em>a hello.</em></h1><p>Meet interesting AI characters, discover their personalities and start a conversation that feels like yours.</p><a class="hero-button" href="#characters">Explore characters <span>↗</span></a></div>
+        <div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-glass glass-back"></div><div class="hero-glass glass-front"><span class="tiny-star">✦</span><div class="sound-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="glass-caption">A new story awaits</span></div><div class="floating-chip chip-top">✧ Made for your imagination</div><div class="floating-chip chip-bottom"><span class="online-dot"></span> Characters are ready</div></div>
+      </section>
+      <section class="discover-section" id="characters">
+        <div class="section-heading"><div><div class="eyebrow muted">FIND YOUR VIBE</div><h2>Discover characters</h2><p>Choose a personality that matches your mood.</p></div><div class="results-count" id="resultsCount">06 characters</div></div>
+        <div class="toolbar"><div class="tabs" role="group" aria-label="Personaj turi"><button class="tab active" data-filter="all">All characters <span>06</span></button><button class="tab" data-filter="anime">Anime</button><button class="tab" data-filter="realistic">Realistic</button></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search characters..." autocomplete="off"><kbd>/</kbd></label></div>
+        <div class="character-grid" id="characterGrid">
+          <article class="character-card" data-type="anime" data-name="mika" data-mood="cheerful playful"><div class="character-image art-mika"><span class="image-tag">ANIME</span><button class="favorite-btn" aria-label="Sevimlilarga qo'shish">♡</button><div class="portrait portrait-mika"><span>美</span></div></div><div class="card-info"><div class="card-title-row"><h3>Mika</h3><span class="status"><i></i> Online</span></div><p>Cheerful · Playful · Sweet</p><div class="card-bottom"><span class="personality">The sunshine</span><button class="chat-button" data-character="Mika">Chat <span>↗</span></button></div></div></article>
+          <article class="character-card" data-type="realistic" data-name="olivia" data-mood="calm thoughtful"><div class="character-image art-olivia"><span class="image-tag">REALISTIC</span><button class="favorite-btn" aria-label="Sevimlilarga qo'shish">♡</button><div class="portrait portrait-olivia"><span>O</span></div></div><div class="card-info"><div class="card-title-row"><h3>Olivia</h3><span class="status"><i></i> Online</span></div><p>Calm · Thoughtful · Warm</p><div class="card-bottom"><span class="personality">The listener</span><button class="chat-button" data-character="Olivia">Chat <span>↗</span></button></div></div></article>
+          <article class="character-card" data-type="anime" data-name="yuki" data-mood="shy caring"><div class="character-image art-yuki"><span class="image-tag">ANIME</span><button class="favorite-btn" aria-label="Sevimlilarga qo'shish">♡</button><div class="portrait portrait-yuki"><span>雪</span></div></div><div class="card-info"><div class="card-title-row"><h3>Yuki</h3><span class="status"><i></i> Online</span></div><p>Shy · Caring · Gentle</p><div class="card-bottom"><span class="personality">The soft soul</span><button class="chat-button" data-character="Yuki">Chat <span>↗</span></button></div></div></article>
+          <article class="character-card" data-type="realistic" data-name="alex" data-mood="confident funny"><div class="character-image art-alex"><span class="image-tag">REALISTIC</span><button class="favorite-btn" aria-label="Sevimlilarga qo'shish">♡</button><div class="portrait portrait-alex"><span>A</span></div></div><div class="card-info"><div class="card-title-row"><h3>Alex</h3><span class="status"><i></i> Online</span></div><p>Confident · Funny · Bold</p><div class="card-bottom"><span class="personality">The charmer</span><button class="chat-button" data-character="Alex">Chat <span>↗</span></button></div></div></article>
+          <article class="character-card" data-type="anime" data-name="hina" data-mood="creative curious"><div class="character-image art-hina"><span class="image-tag">ANIME</span><button class="favorite-btn" aria-label="Sevimlilarga qo'shish">♡</button><div class="portrait portrait-hina"><span>花</span></div></div><div class="card-info"><div class="card-title-row"><h3>Hina</h3><span class="status"><i></i> Online</span></div><p>Creative · Curious · Bright</p><div class="card-bottom"><span class="personality">The daydreamer</span><button class="chat-button" data-character="Hina">Chat <span>↗</span></button></div></div></article>
+          <article class="character-card" data-type="realistic" data-name="noah" data-mood="kind witty"><div class="character-image art-noah"><span class="image-tag">REALISTIC</span><button class="favorite-btn" aria-label="Sevimlilarga qo'shish">♡</button><div class="portrait portrait-noah"><span>N</span></div></div><div class="card-info"><div class="card-title-row"><h3>Noah</h3><span class="status"><i></i> Online</span></div><p>Kind · Witty · Easygoing</p><div class="card-bottom"><span class="personality">The best friend</span><button class="chat-button" data-character="Noah">Chat <span>↗</span></button></div></div></article>
+        </div>
+        <div class="empty-state" id="emptyState" hidden>No characters found. Try another search.</div>
+      </section>
+      <footer><span>© 2026 Flirt AI</span><span>Made for meaningful conversations</span><span>Age-appropriate conversations only.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="chatModal" hidden><section class="chat-preview" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="closeModal" aria-label="Yopish">×</button><div class="modal-avatar" id="modalAvatar">M</div><div class="eyebrow muted">CHARACTER PREVIEW</div><h2 id="modalTitle">Mika</h2><p id="modalDescription">Your next conversation starts here.</p><div class="preview-message">Hey! Nice to meet you. What would you like to talk about?</div><button class="hero-button modal-action" id="startChat">Start conversation <span>↗</span></button><small class="demo-note">Demo preview — AI chat will be connected in the next stage.</small></section></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
